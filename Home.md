@@ -14,7 +14,7 @@
 - [SIP HTTP GET Command Reference (PDF download)](SIP_GET_commands.pdf)
 
 ## Hardware Guide
-- [Pi and Relay Board](pi-relay)
+- [Pi and Relay Board](Using a Pi and a Basic Relay Board)
 - [A simple DIY Relay Interface](Relay-interface)
 - [Installing SIP on Odroid-C2](Installation-(Odroid-C2))
 
