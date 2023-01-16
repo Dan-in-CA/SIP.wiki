@@ -7,3 +7,4 @@ Current List of Plugins (work in progress):
 - ** More to be documented
 
 ## Notes for Plugin Developers
+** Content to be expanded by SIP Dev team.
