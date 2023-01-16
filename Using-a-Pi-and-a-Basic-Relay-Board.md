@@ -1,6 +1,4 @@
-## Using a Pi and a Basic Relay Board
-
-To use a relay, the easiest way is to install the plugin [Relay Board](https://github.com/KanyonKris/relay_board/wiki)
+To use a relay up to 12 channels, the easiest way is to install the plugin [Relay Board](https://github.com/KanyonKris/relay_board/wiki)
 
 Install Steps:
 1. Go to the Plugings tab.
@@ -13,3 +11,5 @@ The GPIO output is listed in the git page by KanyonKris for [Relay Board](https:
 
 Basically the pinout is as follows:
 ![image](https://user-images.githubusercontent.com/10631413/212605643-200316ca-fc4f-4355-9ea0-64ea7fd0f995.png)
+
+To 16 channels, you would use the the relay_16 plugin.
