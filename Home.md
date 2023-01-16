@@ -13,7 +13,7 @@
 - [Using a Flash Drive With SIP](flashdrive)
 - [SIP HTTP GET Command Reference (PDF download)](SIP_GET_commands.pdf)
 
-##Hardware Guide
+## Hardware Guide
 - [Pi and Relay Board](pi-relay)
 - [A simple DIY Relay Interface](Relay-interface)
 - [Installing SIP on Odroid-C2](Installation-(Odroid-C2))
