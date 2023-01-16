@@ -6,7 +6,7 @@
 -   [Programs page](programs_page)
     -   [Enable or Disable a Program](enable_disable_program)
 -   [Run Once page](run_once_page)
--   [Plugins Paage](plugins_page)
+-   [Plugins page](plugins_page)
 -   [Options page](options_page)
     -   [System Section](system_section)
         -   [Show Tooltips](show_tooltips)
