@@ -12,6 +12,7 @@
 - [Extending the life of the SD Card](SD-card-life)
 - [Using a Flash Drive With SIP](flashdrive)
 - [SIP HTTP GET Command Reference (PDF download)](SIP_GET_commands.pdf)
+- [SIP control variable Reference (PDF download)](gv_reference.pdf)
 
 ## Hardware Guide
 - [Pi and Relay Board](pi_relay)
