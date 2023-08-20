@@ -6,7 +6,7 @@
 
 ### Astrogerard has contributed an excellent plugin that allows for a large number is stations to be easily and inexpensively added to SIP.
 
-### It is called "pcf857x_plugin" and is available from the SIP plugins repo through SIP's plugin manager page. It uses i2c and requires SIP to be running under Python 3.
+### It is called [pcf857x_plugin](https://gitlab.com/seventer/pcf857x_plugin_sip/-/blob/main/doc/pcf857x-doc.md) and is available from the SIP plugins repo through SIP's plugin manager page. It uses i2c and requires SIP to be running under Python 3.
 ***
 
 If you don't mind a little soldering you can build this simple but reliable circuit to connect 5V relay boards to your Raspberry Pi. This works with SIP without any software modifications. The interface uses only 4 GPIO pins (plus one for power and one for ground) allowing you to connect other devices to your Pi.
