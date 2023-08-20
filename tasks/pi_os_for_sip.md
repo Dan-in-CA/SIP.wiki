@@ -1,6 +1,6 @@
 # Installing Raspberry Pi OS for SIP
 
-You will need to have a resent version of the Raspberry Pi imager app installed on your computer. A link for imager installation is included at the end of this topic..
+You will need to have a resent version of the Raspberry Pi imager app installed on your computer. A link for imager installation is included at the end of this topic.
 
 Installing SIP requires entering a few commands using a command-line interface. A headless configuration is a simple solution and is recommended. These instructions demonstrate a recommended Raspberry Pi OS installation for use with SIP. It includes some important configuration settings that will help make SIP setup quick and easy.
 
