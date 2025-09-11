@@ -1,6 +1,6 @@
 # Installing Raspberry Pi OS for SIP
 
-You will need to have a recent version of the Raspberry Pi imager app installed on your computer. A link for imager installation is included at the end of this topic.
+You will need to have a resent version of Raspberry Pi imager app installed on your computer. A link for imager installation is included at the end of this topic..
 
 Installing SIP requires entering a few commands using a command-line interface. A headless configuration is a simple solution and is recommended. These instructions demonstrate a recommended Raspberry Pi OS installation for use with SIP. It includes some important configuration settings that will help make SIP setup quick and easy.
 
@@ -8,69 +8,80 @@ Installing SIP requires entering a few commands using a command-line interface. 
 
 2.  Open the Raspberry Pi Imager app answering **Yes** in the User Account Control window that may appear on a Windows computer.
 
-    ![](./images/Pi_imager-1.png)
+    ![](./images/imager_196/imager-196-01.png)
 
-3.  Click the **Choose OS** button.
+3.  Click the **Choose Device** button.
 
-    ![](./images/Pi_imager-2.png)
+    ![](./images/imager_196/imager-196-01-device.png)
 
-4.  Select **Raspberry Pi OS \(other\)**.
+4.  Click the device that matches your Raspberry Pi.
 
-    ![](./images/Pi_imager-3.png)
+    ![](./images/imager_196/imager-196-02.png)
 
-5.  Select **Raspberry Pi OS Lite \(32 Bit\)**.
+5.  Click the **Choose OS** button.
 
-    The Lite version will use less space on the SD card and is quicker to install and upgrade.
+    ![](./images/imager_196/imager-196-01-OS.png)
 
-    ![](./images/Pi_imager-4.png)
+6.  Select **Raspberry Pi OS \(other\)**.
 
-6.  Click the **CHOOSE STORAGE** button.
+    ![](./images/imager_196/imager-196-01-OS-other.png)
 
-    ![](./images/Pi_imager-5.png)
+7.  Select **Raspberry Pi OS Lite \(32 Bit\)**.
 
-7.  Select the device representing your SD card.
+    The Lite version will use less space on the SD card and is quicker to install and upgrade. You can optionally select the 64 bit version if your Pi supports it although SIP will run just fine with 32 bits.
 
-    ![](./images/Pi_imager-6.png)
+    ![](./images/imager_196/imager-196-04.png)
 
-8.  Click the **Advanced Options** button at the lower right corner.
+8.  Click the **CHOOSE STORAGE** button.
 
-    ![](./images/Pi_imager-7.png)
+    ![](./images/imager_196/imager-196-01-storage.png)
 
-9.  Select the **Set hostname** and **Enable SSH** check boxes.
+9.  Select the device representing your SD card.
+
+    ![](./images/imager_196/imager-196-05.png)
+
+10. Click the **Next** button at the lower right corner.
+
+    ![](./images/imager_196/imager-196-01-next.png)
+
+11. Select the **Set hostname** check box.s
 
     For improved security replace the default hostname with something that describes your set up.
 
-    ![](./images/Pi_imager-8.png)
+    ![](./images/imager_196/imager-196-customize-1.png)
 
-10. Enter a **Username** replacing Pi with something unique you will remember and add a **passphrase**.
+12. Select **Set username and password** and enter a **Username** replacing the default name with something unique you will remember and add a **passphrase**.
 
-    Replacing the default Pi username will help improve the security of your SIP installation. For some good advice on creating a secure passphrase see the **Electronic Frontier Foundation** web site linked at the end of this topic.
+    Replacing the default username will help improve the security of your SIP installation. For some good advice on creating a secure passphrase see the **Electronic Frontier Foundation** web site linked at the end of this topic.
 
-    ![](./images/Pi_imager-9.png)
+13. Optional: Select **Configure wireless LAN** and fill in the required fields if you plan to access SIP over WiFi.
 
-11. Optional: Select **Configure wireless LAN** and fill in the required fields if you plan to access SIP over WiFi.
-
-    ![](./images/Pi_imager-10.png)
-
-12. Enable **Set Locale settings** and verify or change the default information.
+14. Enable **Set Locale settings** and verify or change the default information.
 
     This setting is important for proper operation of SIP.
 
-    ![](./images/Pi_imager-11.png)
+15. Click **Services** at the top of the dialog and select **Enable SSH**..
 
-13. Click the **SAVE** button when your settings are complete.
+    ![](./images/imager_196/imager-196-services-1.png)
 
-    ![](./images/Pi_imager-12.png)
+16. Click the **SAVE**button when your settings are complete.
 
-14. Click the **WRITE** button to begin installing the OS onto your SD card.
+17. Click **Yes** to apply your settings.
+
+    ![](./images/imager_196/imager-196-apply-settings.png)
+
+18. Click the **YES** button to begin installing the OS onto your SD card.
 
     After the write and verify operations are complete, you can remove the SD card from your computer and move it to the Raspberry Pi.
 
+    ![](./images/imager_196/imager-196-write.png)
+
 
 **Related information**  
-[Raspberry Pi Imager](https://www.raspberrypi.com/software/)  
-[Electronic Frontier Foundation Secure passphrases](https://www.eff.org/dice)  
-[SSH Access](ssh_access)   
-[Using the install script](using_install.sh)  
+
+
+[Raspberry Pi Imager](https://www.raspberrypi.com/software/)
+[Electronic Frontier Foundation Secure passphrases](https://www.eff.org/dice)
+[SSH Access](ssh_access)    
 [Step-by-step installation](install_steps)  
 [Home](Home)
