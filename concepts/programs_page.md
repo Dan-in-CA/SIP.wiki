@@ -19,7 +19,7 @@ Each program overview includes:
     -  Duration and end time
     -  If the program is recurring within a day, the interval and cut off time
 -   Program controls \(buttons\):
-    -1  An **On Off** button to enable or disable the program
+    -  An **On Off** button to enable or disable the program
     -  A **Run Now** button to run the program Immediately. Note: This will override any running program
     -  An **Edit** button. Clicking this button will open an edit page with the program's settings filled out ready for viewing and editing.
     -  A **Delete** button for the program
