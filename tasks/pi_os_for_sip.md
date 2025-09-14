@@ -82,6 +82,6 @@ Installing SIP requires entering a few commands using a command-line interface. 
 
 [Raspberry Pi Imager](https://www.raspberrypi.com/software/)  
 [Electronic Frontier Foundation Secure passphrases](https://www.eff.org/dice)  
-[SSH Access](ssh_access)    
+[SSH Access](ssh_access)  
 [Step-by-step installation](install_steps)  
 [Home](Home)
