@@ -1,6 +1,6 @@
 # Home Page
 
-The\` Home page is the main control center of the web interface. It includes:
+The Home page is the main control center of the web interface. It includes:
 
 -   A set of buttons for making global changes to the behavior of the system:
     -   ![](./images/system.png) for controlling the overall operation of the software.
