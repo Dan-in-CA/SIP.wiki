@@ -59,10 +59,10 @@ Software version
 The software revision. Clicking the Software link will open the SIP GitHub repository.
 
 </td></tr></tbody>
-</table>**Related information**  
+</table>
 
 
+**Related information**
 [Options page](options_page)
-
 [Accessing the web UI](ui_access)
 
