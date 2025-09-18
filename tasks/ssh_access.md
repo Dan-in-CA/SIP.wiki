@@ -31,7 +31,6 @@ If you installed Raspberry Pi OS using the Imager app as described in **Installi
     Make a note of the IP address that is shown as the first part of the response \(up to the first space\). It can be used for accessing SIP's user interface.  
 
 **Related information**  
-[Installing Raspberry Pi OS for SIP](pi_os_for_sip)  
-[Using the install script](using_install.sh)  
+[Installing Raspberry Pi OS for SIP](pi_os_for_sip)   
 [Step-by-step installation](install_steps)  
 [Home](Home)
