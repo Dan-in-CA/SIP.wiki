@@ -19,6 +19,6 @@ The Home page is the main control center of the web interface. It includes:
 -   ![](./images/stop-all.png) immediately cancels a running irrigation station
 
 **Related information**  
-[Options page]()
+[Options page]()  
 [Home]()
 
