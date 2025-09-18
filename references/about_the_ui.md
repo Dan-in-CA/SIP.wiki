@@ -43,7 +43,7 @@ CPU Temp
 
 </td><td>
 
-The temperature of the Raspberry Pi processor. 50-70&amp;degC is considered normal, above 85&amp;degC risks damaging the processor Click to toggle between &amp;degC and &amp;degF.
+The temperature of the Raspberry Pi processor. 50-70&deg;degC is considered normal, above 85&deg;degC risks damaging the processor Click to toggle between &deg;degC and &deg;degF.
 
 </td></tr></tbody>
 </table><table><tbody><tr><td>
