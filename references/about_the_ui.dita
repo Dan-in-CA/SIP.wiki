@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN"
+"reference.dtd">
+<reference id="aboutsipsui">
+  <title>About SIP's User Interface</title>
+
+  <shortdesc>SIP uses Internet technology to provide a User Interface (UI) in
+  the form of a local, self hosted, web site. You can access the web interface
+  from most devices with a browser such as a laptop, tablet, or phone. The
+  pages of the UI consist of a page within a page. The parent or base page
+  surrounds the child content pages on the left, top and bottom and contains
+  the clock, header, a navigation bar, and footer. These elements are always
+  visible except on the optional Login page.</shortdesc>
+
+  <refbody>
+    <section><title>Clock</title><p>The clock shows the current local time and
+    date. It can be configured on the <b>Options page</b> to display 24 hour
+    (default) or 12 hour AM, PM format..</p></section>
+
+    <section><title>Header</title>The header contains the SIP logo and if a
+    <b>System name</b> other than SIP is entered in the <b>System</b> section
+    of the <b>Options page</b> that name will be shown. This can be useful if
+    more than one SIP system is being used.</section>
+
+    <section><title>Navigation bar</title><image href="navBar.png"/><p>Appears
+    to be part of the content page but is actually part of the parent page. It
+    provides a means of accessing the UI pages of interest.</p></section>
+
+    <section><title>Footer</title><p>Includes the following
+    elements:</p></section>
+
+    <properties>
+      <property>
+        <proptype>Help button</proptype>
+
+        <propvalue><image href="../images/help_button.png"/></propvalue>
+
+        <propdesc>Opens the SIP documentation wiki in a separate browser
+        tab.</propdesc>
+      </property>
+    </properties>
+
+    <properties>
+      <property>
+        <proptype>CPU Temp</proptype>
+
+        <propvalue><image href="temperature.png"/></propvalue>
+
+        <propdesc>The temperature of the Raspberry Pi processor.
+        50-70&amp;degC is considered normal, above 85&amp;degC risks damaging
+        the processor Click to toggle between &amp;degC and
+        &amp;degF.</propdesc>
+      </property>
+    </properties>
+
+    <properties>
+      <property>
+        <proptype>Software version</proptype>
+
+        <propvalue><image href="sw_version.png"/></propvalue>
+
+        <propdesc>The software revision. Clicking the Software link will open
+        the SIP GitHub repository.</propdesc>
+      </property>
+    </properties>
+  </refbody>
+
+  <related-links>
+    <link href="???">
+      <linktext>Options page</linktext>
+    </link>
+
+    <link href="???">
+      <linktext>Accessing the web UI</linktext>
+    </link>
+  </related-links>
+</reference>
