@@ -20,5 +20,5 @@ The Home page is the main control center of the web interface. It includes:
 
 **Related information**  
 [Options page](options_page)  
-[Home](home)
+[wiki Home](home)
 
