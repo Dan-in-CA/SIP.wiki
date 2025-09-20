@@ -10,7 +10,6 @@
 -   [Plugins page](plugins_page)
 -   [Options page](options_page)
     -   [System Section](system_section)
-        -   [Show Tooltips](show_tooltips)
         -   [Set System name](set_system_name)
         -   [Set Location](set_location)
         -   [Select Language](select_language)
