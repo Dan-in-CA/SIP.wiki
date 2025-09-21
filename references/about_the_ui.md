@@ -64,6 +64,6 @@ The software revision. Clicking the Software link will open the SIP GitHub repos
 
 **Related information**  
 [Options page](options_page)  
-[Accessing the web UI](ui_access)
+[Accessing the web UI](ui_access)  
 [Wiki Home](home)  
 
