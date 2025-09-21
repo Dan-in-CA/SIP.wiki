@@ -22,7 +22,7 @@ Name column
 Text entry fields for assigning names to stations. Names must be 30 characters or less.
 
 </td></tr><tr><td>
-<a name="enabled-column"></a><br/>
+<a name="enabled-column"></a>
 
 Enabled? column
 
