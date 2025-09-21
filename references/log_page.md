@@ -11,6 +11,6 @@ Clicking the **Refresh button** will reload the log data and show any new record
 Logging can be enabled or disabled and the number of records to store \(limit\) can be set in the **Logging** section of the **Options page**. If logging is disabled the timeline on the home page will not show run history.
 
 **Related information**  
-[Options page Logging](logging_section)  
+[Options page Logging](logging)  
 [Wiki Home](home)
 
