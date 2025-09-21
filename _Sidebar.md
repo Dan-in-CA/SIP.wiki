@@ -19,7 +19,7 @@
             -   [HTTP port](set_port)
         -   [Set Water Scaling](water_scaling) 
     -   [Stations section](stations_section)  
-        -   [Assign station names](#name-column/references/stations-section)
+        -   [Assign station names](#name-column/references/stations_section.md)
         -   [Hide/show stations](stations_section)
     -   [Station Handling section](Station_handling)
         -   [About Sequential and Concurrent modes](about_sequential)
