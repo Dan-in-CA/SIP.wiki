@@ -11,5 +11,5 @@ Clicking the **Submit Changes** button at the bottom of the page will save all o
 Clicking the **Cancel** button will discard all changes and return you to the home page.  
 
 **Related information**  
-[Home](home)
+[Wiki Home](home)
 
