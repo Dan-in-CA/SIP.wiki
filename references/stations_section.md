@@ -6,7 +6,8 @@ The stations section combines the Stations page and Configure Master page from e
 
 <table><tbody><tr><td>
 
-<a name = "Station column"></a>
+<a name="Station-column"></a>
+Station column
 
 </td><td>
 
