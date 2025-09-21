@@ -33,4 +33,4 @@ If you installed Raspberry Pi OS using the Imager app as described in **Installi
 **Related information**  
 [Installing Raspberry Pi OS for SIP](pi_os_for_sip)   
 [Step-by-step installation](install_steps)  
-[Home](Home)
+[Wiki Home](Home)
