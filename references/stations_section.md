@@ -6,7 +6,6 @@ The stations section combines the Stations page and Configure Master page from e
 
 <table><tbody><tr><td>
 
-<a name="Station-column"></a>
 Station column
 
 </td><td>
@@ -14,7 +13,7 @@ Station column
 lists the stations by number. It is for reference only
 
 </td></tr><tr><td>
-
+<a name="name-column"></a>
 Name column
 
 </td><td>
