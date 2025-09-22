@@ -39,7 +39,7 @@ After restarting, the UI will appear in the chosen language.
 </td><td>
 
 Un check the box to select the 12 hour, AM/PM format.
-<a name="HTTP-port"></a>
+<a name="http-port"></a>
 </td></tr><tr><td>
 HTTP port
 
