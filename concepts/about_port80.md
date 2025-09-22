@@ -11,4 +11,6 @@ You can avoid the conflict by changing SIP's port number on the Options page to 
 ```
 [URL of the Raspberry pi]:8080
 ```
-
+**Related information**  
+[Options page system secion](system_section)  
+[Wiki Home](home)
