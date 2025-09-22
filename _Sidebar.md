@@ -19,7 +19,7 @@
             -   [HTTP port](set_port)
         -   [Set Water Scaling](water_scaling) 
     -   [Stations section](stations_section)  
-        -   [Assign station names](stations_secntio#name-column)
+        -   [Assign station names](stations_secntion#name-column)
         -   [Hide/show stations](stations_section#enabled-column)
         -   [Configure Master](stations_section#master-column)   
         -   [Ignore Rain](stations_section#ignore-rain-column)
