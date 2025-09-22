@@ -15,7 +15,7 @@
         -   [Set Location](system_section#set-location)
         -   [Select Language](system_section#select-language)
         -   [Clock format](system_section#clock-format)
-        -   [About the HTTP port number](about-port80)
+        -   [About the HTTP port number](about_port80)
             -   [HTTP port](system_section#http-port)
         -   [Set Water Scaling](system_section#set-water-scaling) 
     -   [Stations section](stations_section)  
