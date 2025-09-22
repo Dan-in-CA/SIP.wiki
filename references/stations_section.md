@@ -14,14 +14,16 @@ lists the stations by number. It is for reference only
 
 </td></tr><tr><td>
 <a name="name-column"></a>
+
 Name column
 
 </td><td>
 
 Text entry fields for assigning names to stations. Names must be 30 characters or less.
 
-</td></tr><tr><td>
 <a name="enabled-column"></a>
+</td></tr><tr><td>
+
 Enabled? column
 
 </td><td>
@@ -30,6 +32,7 @@ If checked the station will be shown in the UI. If a box is not checked the stat
 
 </td></tr><tr><td>
 <a name="master-column"></a>
+
 Master? column
 
 </td><td>

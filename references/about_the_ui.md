@@ -14,7 +14,7 @@ The header contains the SIP logo and if a **System name** other than SIP is ente
 
 ![](./images/navBar.png)
 
-Appears to be part of the content page but is actually part of the parent page. It provides a means of accessing the UI pages of interest.
+Appears to be part of the content page but is actually part of the parent page. It provides a means of accessing UI pages of interest.
 
 ## Footer
 
@@ -39,7 +39,7 @@ CPU Temp
 
 </td><td>
 
-![](./images/temperature.png)
+![](./images/temperature-sm.png)
 
 </td><td>
 
@@ -64,6 +64,6 @@ The software revision. Clicking the Software link will open the SIP GitHub repos
 
 **Related information**  
 [Options page](options_page)  
-[Accessing the web UI](ui_access)
+[Accessing the web UI](ui_access)  
 [Wiki Home](home)  
 
