@@ -1,4 +1,9 @@
 # System Section
+
+The system section holds basic SIP configuration options needed for proper operation.
+
+![](./images/opt_system.png)
+
 <a name="set-system-name"></a>
 <table><tbody><tr><td>
 System Name
@@ -26,7 +31,7 @@ The language option can change the language used in the web interface
 2. Click the language you wish to use in the interface.  
 3. Click the **Submit Changes** button at the bottom of the page.  
 
-After restarting the UI will appear in the chosen language.
+After restarting, the UI will appear in the chosen language.
 <a name="clock-format"></a>
 </td></tr><tr><td>
 24-hour clock
@@ -40,8 +45,8 @@ HTTP port
 
 </td><td>
 
-Enter the port number you wish to use, e.g. 8080.
-80 is the default for web pages. If the port number is changed you will need to add a colon \(:\) followed by the new port number to SIP's URL to reconnect.
+Enter the port number you wish to use, e.g. 8080.  
+80 is the default for web pages. If the port number has been changed you will need to add a colon \(:\) followed by the new port number to SIP's URL to reconnect.
 
 </td></tr><tr><td>
 
