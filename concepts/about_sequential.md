@@ -6,3 +6,4 @@ Concurrent mode allows more than one station to run at the same time. This is us
 
 **Warning:** Running several stations in concurrent mode can draw excessive power and reduce water pressure so use with caution.
 
+[Wiki Home](home)
