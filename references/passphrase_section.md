@@ -42,8 +42,8 @@ Enter the passphrase again to be sure it is correct.
 </table>
 **Related information**  
 
-[Login page](about_login)
-[Using a passphrase](passphrase_login)
-[Create strong passphrases](https://www.eff.org/dice)
+[Login page](about_login)  
+[Using a passphrase](passphrase_login)  
+[Create strong passphrases](https://www.eff.org/dice)  
 [Wiki Home](home)
 
