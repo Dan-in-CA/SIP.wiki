@@ -57,6 +57,6 @@ Adjusts master stop time by up to plus or minus 60 seconds.
 </td></tr></tbody>
 </table>**Related information**  
 
-[Options page]()
+[Options page]()  
 [Wiki Home]()
 
