@@ -11,6 +11,6 @@ The password provides only minimal security. It is indented to prevent unauthori
 
 **Related information**  
 
-[Using a passphrase](passphrase_login)
+[Using a passphrase](passphrase_login)  
 [Manage passphrase section](passphrase_section)  
 [Wiki Home](home)
