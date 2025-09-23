@@ -25,5 +25,5 @@ Indicates the switch type of the rain sensor. Un select for normally closed type
 </td></tr></tbody>
 </table>  
  
-[Wiki Home]()
+[Wiki Home](home)
 
