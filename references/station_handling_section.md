@@ -31,7 +31,7 @@ Station delay
 
 </td><td>
 
-Adds seconds of delay to a station's start time. Can be up to 240 seconds.
+Adds seconds of delay to a station's start time. Can be up to 240 seconds (4 minutes).
 <a name="active-low-relay"></a>
 </td></tr><tr><td>
 Active low relay
