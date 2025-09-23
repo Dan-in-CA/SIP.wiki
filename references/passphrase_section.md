@@ -39,7 +39,7 @@ Confirm passphrase
 Enter the passphrase again to be sure it is correct.
 
 </td></tr></tbody>
-</table>
+</table>  
 **Related information**  
 
 [Login page](about_login)  
