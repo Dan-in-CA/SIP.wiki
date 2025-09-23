@@ -2,7 +2,7 @@
 
 Control if a rain sensor will be used and the switch type.
 
-![](./opt_rain.png)
+![](./images/opt_rain.png)
 
 On a Raspberry Pi, you can connect a Rain Sensor directly to physical pins 6 \(ground\) and 8 \(GPIO 14\).
 
