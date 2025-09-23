@@ -18,6 +18,6 @@ Logging in to SIP with a passphrase can help protect your SIP settings from acci
 
     The default passphrase is **opendoor**.
 
-    Wen you log in with a passphrase you begin a session. If you close SIP's browser tab without logging out, you can re-open SIP with the same browser without the passphrase. Logging out will end the session.
+    Wen you log in with a passphrase you begin a session. If you close SIP's browser tab without logging out, you can re-open SIP with the same browser without the passphrase. Logging out will end the session.  
 
-
+[Wiki Home](home)
