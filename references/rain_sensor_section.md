@@ -23,8 +23,7 @@ Normally open
 Indicates the switch type of the rain sensor. Un select for normally closed type
 
 </td></tr></tbody>
-</table>**Related information**  
-
-
+</table>  
+ 
 [Wiki Home]()
 
