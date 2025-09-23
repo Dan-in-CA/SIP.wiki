@@ -39,5 +39,7 @@
     -   [Rain Sensor section](rain_sensor_section)
     -   [Logging section](logging_section)
     -   [Manage Passphrase section](passphrase_section)
+        -   [Enable passphrase](passphrase_section#enable-passphrase)
+        -   [Change passphrase](passphrase_section#change-passphrase)
     -   [System Restart section](system_restart)
 

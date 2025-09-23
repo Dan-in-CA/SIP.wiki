@@ -5,7 +5,7 @@ Enable and disable passphrase requirement. Change passphrase.
 ![](./images/opt_passphrase.png)
 
 Enabling a passphrase adds an optional login page when the SIP UI is first opened. a Logout button is also added to the navigation bar.
-
+<a name="enable-passphrase"></a>
 <table><tbody><tr><td>
 
 Enable passphrase
@@ -15,7 +15,7 @@ Enable passphrase
 Selecting this box adds a passphrase requirement to the SIP UI. A passphrase can include spaces \(multiple words.\)
 
 </td></tr><tr><td>
-
+<a name="change-passphrase"></a>
 Current passphrase
 
 </td><td>
