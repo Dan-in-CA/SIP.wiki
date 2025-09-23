@@ -38,6 +38,6 @@
         -   [Master off delay](Station_handling_section#master-off-delay)
     -   [Rain Sensor section](rain_sensor_section)
     -   [Logging section](logging_section)
-    -   [Manage Passphrase section](passphrase_sectionn)
+    -   [Manage Passphrase section](passphrase_section)
     -   [System Restart section](system_restart)
 
