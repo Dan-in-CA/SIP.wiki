@@ -8,3 +8,8 @@ The login page presents a text box for entering a password before other SIP page
 
 **Note:**
 The password provides only minimal security. It is indented to prevent unauthorized change to SIP settings.
+
+**Related information**  
+
+[Manage passphrase section](passphrase_section)  
+[Wiki Home](home)
