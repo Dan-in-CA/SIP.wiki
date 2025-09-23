@@ -24,6 +24,6 @@ The time span covered by the log depends on how many stations are in use and how
 </table>  
 **Related information**  
 
-[Log page]()  
-[Wiki Home]()
+[Log page](log_page)  
+[Wiki Home](home)
 
