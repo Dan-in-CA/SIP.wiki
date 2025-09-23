@@ -32,7 +32,7 @@
             -   [Sequential](Station_handling_section#sequential)
         -   [Individual Duration](Station_handling_section#individual-duration)
         -   [Station extensions](Station_handling_section#station-extensions)
-        -   [Station delay](Station_handling_section#station_delay)
+        -   [Station delay](Station_handling_section#station-delay)
         -   [Active low relay](Station_handling_section#active-low-relay)
         -   [Master on delay](Station_handling_section#master-on-delay)
         -   [Master off delay](Station_handling_section#master-off-delay)
