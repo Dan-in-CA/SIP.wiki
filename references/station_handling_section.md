@@ -17,7 +17,7 @@ Individual Duration
 
 </td><td>
 
-By default all stations in an irrigation program share the same duration run time\) Selecting this option allows each station in a program to have an individual run time.
+By default all stations in an irrigation program share the same duration \(run time\) Selecting this option allows each station in a program to have an individual run time.
 <a name="station-extensions"></a>
 </td></tr><tr><td>
 Station extensions
