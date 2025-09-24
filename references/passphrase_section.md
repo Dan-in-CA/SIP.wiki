@@ -20,7 +20,7 @@ Current passphrase
 
 </td><td>
 
-To add or change the passphrase enter the current passphrase \(**opendoor** is default in new SIP installations\).
+To change the passphrase enter the current passphrase \(**opendoor** is default in new SIP installations\).
 
 </td></tr><tr><td>
 
