@@ -39,8 +39,9 @@ Confirm passphrase
 Enter the passphrase again to be sure it is correct.
 
 </td></tr></tbody>
-</table>**Related information**  
+</table>
 
+**Related information**  
 [Login page](about_login)  
 [Using a passphrase](passphrase_login)  
 [Create strong passphrases](https://www.eff.org/dice)  
