@@ -2,7 +2,7 @@
 
 When the plugin button on the navigation bar is clicked, the plugins drop down menu will open.  
 
-![](./nav-plugin_menu.png)
+![](./nav_plugin_menu.png)
 
 If a plugin name is clicked the UI page for that plugin will open.
 
@@ -48,6 +48,6 @@ Opens a page with a list of available plugins. See I**installing a plugin** link
 Opens a Wiki about writing plugins in a separate browser tab.
 
 **Related information**  
-[Install a plugin]()  
-[Wiki Home]()
+[Install a plugin](install_a_plugin)  
+[Wiki Home](home)
 
