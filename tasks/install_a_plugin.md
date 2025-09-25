@@ -10,7 +10,7 @@ The steps that follow will walk you through installing a SIP plugin.
 
     The plugins UI page will open
 
-3.  Click the **Browse More Plugins**button
+3.  Click the **Browse More Plugins** button
 
     A list of available plugins will open
   
@@ -29,5 +29,7 @@ The steps that follow will walk you through installing a SIP plugin.
     SIP will restart and the plugin will be loaded.
 
     If the plugin does not appear in the plugins dropdown menu, refresh the page \(F5\).
+
+[Wiki Home](home)
 
 
