@@ -12,7 +12,8 @@ The steps that follow will walk you through installing a SIP plugin.
 
 3.  Click the **Browse More Plugins**button
 
-    A list of available plugins will open  
+    A list of available plugins will open
+  
     ![](./images/plugins_list.png)
 
 4.  Select a plugin by clicking the check box next to the plugin name
