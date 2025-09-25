@@ -1,1 +1,0 @@
-Info on SIP Plugins is located in the [SIP Plugins](https://github.com/Dan-in-CA/sip_plugins) git repository
