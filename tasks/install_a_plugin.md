@@ -30,4 +30,6 @@ The steps that follow will walk you through installing a SIP plugin.
 
     If the plugin does not appear in the plugins dropdown menu, refresh the page \(F5\).
 
+[Wiki Home](home)
+
 
