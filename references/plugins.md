@@ -2,8 +2,7 @@
 
 When the plugin button on the navigation bar is clicked, the plugins drop down menu will open.  
 
-![](./manage_pugins.png)
-![](./nav_plugin_menu.png)
+![](./plugin_menu.png)
 
 If a plugin name is clicked the UI page for that plugin will open.
 
