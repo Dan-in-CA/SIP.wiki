@@ -21,7 +21,7 @@ The steps that follow will walk you through installing a SIP plugin.
 
     the plugin will be downloaded to SIP. This may take several seconds. You will be returned to the Plugins page.
 
-6.  Click the **Enabled**box****next to the plugin's name.
+6.  Click the **Enabled**box next to the plugin's name.
 
 7.  Click the **Update Enabled** button at the bottom of the page.
 
