@@ -2,6 +2,7 @@
 
 When the plugin button on the navigation bar is clicked, the plugins drop down menu will open.  
 
+![](./manage_pugins.png)
 ![](./nav_plugin_menu.png)
 
 If a plugin name is clicked the UI page for that plugin will open.
@@ -39,13 +40,12 @@ Uninstall?
 Selected plugins will be removed when the **Uninstall**button is clicked.
 
 </td></tr></tbody>
-</table>  
-## Browse More Plugins
+</table>
 
+## Browse More Plugins
 Opens a page with a list of available plugins. See I**installing a plugin** linked below.
 
 ## Roll Your Own
-
 Opens a Wiki about writing plugins in a separate browser tab.
 
 **Related information**  
