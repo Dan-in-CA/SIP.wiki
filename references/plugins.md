@@ -39,7 +39,8 @@ Uninstall?
 Selected plugins will be removed when the **Uninstall**button is clicked.
 
 </td></tr></tbody>
-</table>## Browse More Plugins
+</table>  
+## Browse More Plugins
 
 Opens a page with a list of available plugins. See I**installing a plugin** linked below.
 
