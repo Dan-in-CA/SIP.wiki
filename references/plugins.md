@@ -51,5 +51,3 @@ Opens a Wiki about writing plugins in a separate browser tab.
 [Install a plugin](install_a_plugin)  
 [Wiki Home](home)
 
-![](./plugin_menu.png)
-
