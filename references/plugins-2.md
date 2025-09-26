@@ -8,5 +8,5 @@ If a plugin name is clicked the UI page for that plugin will open.
 
 If the **Manage Plugins** button is clicked the main plugins page will open.
 
-![](./plugin_manager.png)
+![](./manage_pugins.png)
 
