@@ -5,5 +5,5 @@
 
 If the **Manage Plugins** button is clicked the main plugins page will open.
 
-![](./manage_pugins.png)
+![](./plugin_menu-3.png)
 
