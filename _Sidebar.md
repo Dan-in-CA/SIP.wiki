@@ -7,7 +7,7 @@
 -   [Programs page](programs_page)
     -   [Enable or Disable a Program](enable_disable_program)
 -   [Run Once page](run_once_page)
--   [Plugins menu](plugins)
+-   [Plugins menu](plugins-2)
     -   [Install a plugin](install_a_plugin)
 -   [Log page](log_page)
 -   [Options page](options_page)
