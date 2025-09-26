@@ -42,5 +42,5 @@
     -   [Manage Passphrase section](passphrase_section)
         -   [Enable passphrase](passphrase_section#enable-passphrase)
         -   [Change passphrase](passphrase_section#change-passphrase)
-    -   [System Restart section](system_restart)
+    -   [System Restart section](restart_section)
 
