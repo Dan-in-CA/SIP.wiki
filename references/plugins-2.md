@@ -1,6 +1,6 @@
 # Plugin Menu
 
-![](./nav-plugin_menu.png)
+![](./manage_plugins.png)
 
 
 If the **Manage Plugins** button is clicked the main plugins page will open.
