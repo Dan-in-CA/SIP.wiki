@@ -39,8 +39,8 @@ Auto - Manual
 Switches between normal, automatic mode, and manual mode.-   Auto mode runs scheduled irrigation programs. The timeline is visible.
 -   Manual mode preempts regular irrigation programs and replaces the timeline with buttons for switching stations on and off. Optional minute, second **\(MM:SS\)** fields allow for setting a specific duration. Otherwise a station will remain on until the On/Off button is clicked or SIP is returned to Auto mode.
 
-</td></tr></tbody>
-</table>## Timeline
+</td></tr></tbody></table> 
+## Timeline
 
 The timeline includes features for monitoring SIP's operation in real time. The timeline is a table with a row for each station.
 
@@ -75,8 +75,8 @@ Timeline footer
 
 Holds a timeline legend that relates program colors to names or numbers.
 
-</td></tr></tbody>
-</table>## Stop All Stations button
+</td></tr></tbody></table>  
+## Stop All Stations button
 
 The **Stop All Stations** button cancels the currently running program.
 
