@@ -91,4 +91,5 @@ The **Stop All Stations** button cancels the currently running program.
 
 **Related information**  
 [Options page](options_page)  
+[programs page](programs_page)  
 [wiki Home](home)
