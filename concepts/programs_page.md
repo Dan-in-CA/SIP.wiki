@@ -22,5 +22,7 @@ Each program overview includes:
     -   An **On Off** button to enable or disable the program
     -   A **Run Now** button to run the program Immediately even if the program is disabled. **Note**: This will override any running program
     -   An **Edit** button. Clicking this button will open an edit page with the program's settings filled out ready for viewing and editing.
-    -   A **Delete** button for the program
+    -   A **Delete** button for the program  
+
+[wiki Home](home)
 
