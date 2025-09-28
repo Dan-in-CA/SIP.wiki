@@ -35,7 +35,7 @@ Uninstall?
 
 </td><td>
 
-Selected plugins will be removed when the **Uninstall**button is clicked.
+Selected plugins will be removed when the **Uninstall** button is clicked.
 
 </td></tr></tbody>
 </table>
