@@ -2,7 +2,7 @@
 
 The main page for controlling and monitoring SIP's operation.
 
-![](./home_page.png)
+![home page](./images/home_page.png)
 
 ## Control buttons
 
