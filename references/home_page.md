@@ -66,7 +66,10 @@ Timeline body
 
 Includes:  
 -   A column of station names.
--   A column of status boxes. The status box is red when the station is off, dark green with the station's duration when the station is scheduled but pending, bright green with a count down of the remaining time when a station is running.
+-   A column of status boxes. 
+    -   The status box is red when the station is off,  
+    -   dark green with the station's duration when the station is scheduled but pending,  
+    -   bright green with a count down of the remaining time when a station is running.
 -   A group of 24 hours columns that that include:
     -   Event markers that are color coded by program. Markers for future events are indicated by diagonal white strips. Markers of past events are a solid color. Hover the mouse pointer over an event marker to open a tool tip with program, start time and end time.
     -   With the Today view selected, current time is indicated by a red vertical line that gradually sweeps across the hour columns.
