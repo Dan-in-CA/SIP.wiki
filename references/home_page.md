@@ -51,7 +51,8 @@ Timeline header
 
 </td><td>
 
-Includes:-   Text showing the day and date being viewed
+Includes:  
+-   Text showing the day and date being viewed
 -   **&lt;&lt;Prev Day** button for viewing irrigation history
 -   **Today** button for viewing current SIP activity in real time
 -   **Next Day&gt;&gt;** button for viewing future irrigation schedules
