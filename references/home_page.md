@@ -37,7 +37,8 @@ Auto - Manual
 </td><td>
 
 Switches between normal, automatic mode, and manual mode.-   Auto mode runs scheduled irrigation programs. The timeline is visible.
--   Manual mode preempts regular irrigation programs and replaces the timeline with buttons for switching stations on and off. Optional minute, second **\(MM:SS\)** fields allow for setting a specific duration. Otherwise a station will remain on until the On/Off button is clicked or SIP is returned to Auto mode.
+-   Manual mode preempts regular irrigation programs and replaces the timeline with buttons for switching stations on and off. 
+-   Optional minute, second **\(MM:SS\)** fields allow for setting a specific duration. Otherwise a station will remain on until the On/Off button is clicked or SIP is returned to Auto mode.
 
 </td></tr></tbody></table>  
  
