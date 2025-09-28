@@ -2,7 +2,7 @@
 
 When the plugin button on the navigation bar is clicked, the plugins drop down menu will open.  
 
-![](./plugin_menu-3.png)
+![](https://github.com/Dan-in-CA/SIP/wiki/nav-plugin_menu.png)
 
 If a plugin name is clicked the UI page for that plugin will open.
 
