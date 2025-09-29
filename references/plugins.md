@@ -7,7 +7,7 @@ When the plugin button on the navigation bar is clicked, the plugins drop down m
 -    If a plugin name is clicked the UI page for that plugin will open.
 -    If the **Manage Plugins** button is clicked the main plugins page will open.
 
-![](./manage_pugins.png)
+![](https://github.com/Dan-in-CA/SIP/wiki/images/manage_plugins.png)
 
 ## Installed Plugins
 
