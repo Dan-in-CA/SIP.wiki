@@ -12,7 +12,7 @@ System on - System off
 
 </td><td>
 
-Controls overall SIP operation. Can be used to suspend SIP during during part of the year but allow other apps on the system to continue running.
+Controls overall SIP operation. Can be used to suspend SIP during part of the year but allow other apps on the system to continue running.
 
 </td></tr><tr><td>
 
@@ -36,7 +36,8 @@ Auto - Manual
 
 </td><td>
 
-Switches between normal, automatic mode, and manual mode.-   Auto mode runs scheduled irrigation programs. The timeline is visible.
+Switches between normal, automatic mode, and manual mode.  
+-   Auto mode runs scheduled irrigation programs. The timeline is visible.
 -   Manual mode preempts regular irrigation programs and replaces the timeline with buttons for switching stations on and off. 
 -   Optional minute, second **\(MM:SS\)** fields allow for setting a specific duration. Otherwise a station will remain on until the On/Off button is clicked or SIP is returned to Auto mode.
 
