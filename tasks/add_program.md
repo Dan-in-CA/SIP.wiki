@@ -58,7 +58,7 @@ Click the **Single Pass - Recurring** button to schedule a program to run multip
 </td><td>
 
 Toggles between:  
--   **Weekly** \(default\) allows selecting individual weekdays. Also includes an **Any Day - Restrict Day** button that can enable an **Even - Odd** day of the month restriction.
+-   **Weekly** \(default\) allows selecting individual weekdays. Also includes an **Any Day - Restrict Day** button that can enable an **Even - Odd** (day of the month) restriction.
 -   **Interval** sets a program to run every few days
 
 </td></tr><tr><td id="d53e168">
