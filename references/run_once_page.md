@@ -6,6 +6,6 @@ This page can be used for testing and to provide additional irrigation on a one-
 
 The Run Once page presents a list of enabled stations with minute and seconds fields for setting run durations.
 
-If another program is running when the **Run Now** button is .Clicked the other program will be interrupted.
+**Note:** If another program is running when the **Run Now** button is clicked the other program will be interrupted.
 
 [Wiki Home](home)
