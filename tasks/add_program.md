@@ -47,7 +47,7 @@ Enables \(default\) or disables a program. A disabled program remains in the sys
 
 </td><td>
 
-Click the **Single Pass - Recurring**button to schedule a program to run multiple times a day. A dialog will open:  
+Click the **Single Pass - Recurring** button to schedule a program to run multiple times a day. A dialog will open:  
 -   **Every:** sets the time interval in hours and minutes between program starts.
 -   **Until:** sets the cutoff time
 
