@@ -31,7 +31,7 @@ The steps below will configure the minimum settings for a working program. A pro
 
 ## Additional Settings
 
-Use additional settings to adjust program scheduling
+Use additional settings to fine tune program scheduling
 
 <table><tbody><tr><td id="d53e107">
 
