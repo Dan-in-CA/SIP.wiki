@@ -67,7 +67,7 @@ Toggles between:
 
 </td><td>
 
-Must be set in **Options page** &gt; **Station Handling** &gt; **Individual Durations**. Adds minutes and seconds input fields for each station.  
+Individual duration must be set in **Options page** &gt; **Station Handling** &gt; **Individual Durations**. Adds minutes and seconds input fields for each station.  
 
 ![](./images/add_program_idd.png)
 
