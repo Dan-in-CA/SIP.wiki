@@ -24,7 +24,7 @@ Each program overview includes:
     -   An **Edit** button. Clicking this button will open an edit page with the program's settings filled out ready for viewing and editing. See **Add A New Program** for information about settings.
     -   A **Delete** button for the program  
 
-**Related information**
-[Add a New Program](add_program)
+**Related information**  
+[Add a New Program](add_program)  
 [wiki Home](home)
 
