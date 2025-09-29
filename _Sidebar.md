@@ -5,6 +5,7 @@
 	-   [Using a passphrase](passphrase_login)
 -   [Home page](home_page)
 -   [Programs page](programs_page)
+    -   [Add A New Program](add_program)
     -   [Enable or Disable a Program](enable_disable_program)
 -   [Run Once page](run_once_page)
 -   [Plugins menu](plugins)
