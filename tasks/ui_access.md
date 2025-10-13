@@ -6,7 +6,7 @@ With the Pi booted up and SIP running use one of the steps below to open the UI 
 
 -   Enter the Pi's hostname followed by **.local** into your browser's address bar
 
-    replace ** \<hostname\>**with the Pi's hostname.
+    replace **\<hostname\>**with the Pi's hostname.
 
     \<hostname\>.local
 
