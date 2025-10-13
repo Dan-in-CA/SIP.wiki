@@ -1,6 +1,6 @@
 # Log Page
 
-The Log page displays a formatted view of log data from the log.json file in SIP's data folder.
+The Log page displays a formatted view of log data from the log.json file in SIP's data folder with the newest record at the top.
 
 ![](./images/log_page.png)
 
