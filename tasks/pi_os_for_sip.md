@@ -44,7 +44,7 @@ Installing SIP requires entering a few commands using a command-line interface. 
 
     ![](./images/imager_196/imager-196-01-next.png)
 
-11. Select the **Set hostname** check box.s
+11. Select the **Set hostname** check box.
 
     For improved security replace the default hostname with something that describes your set up.
 
