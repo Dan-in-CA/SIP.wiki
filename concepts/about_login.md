@@ -7,7 +7,7 @@ You can enable this page to add a password requirement by selecting the **Enable
 The login page presents a text box for entering a password before other SIP pages are accessible. ![](./images/login_page.png)
 
 **Note:**
-The password provides only minimal security. It is indented to prevent unauthorized change to SIP settings.
+The password provides only minimal security. It is indented to prevent unauthorized changes to SIP settings.
 
 **Related information**  
 
